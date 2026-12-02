@@ -17,6 +17,7 @@ fn main() {
     }
 
     let cmake = Config::new("oneDNN")
+        .define("CMAKE_INSTALL_LIBDIR", "lib")
         .define("ONEDNN_LIBRARY_TYPE", "STATIC")
         .define("ONEDNN_BUILD_DOC", "OFF")
         .define("ONEDNN_BUILD_EXAMPLES", "OFF")
