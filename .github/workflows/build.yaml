@@ -10,12 +10,20 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.13"
       - uses: actions/checkout@v7
-      - uses: dprint/check@v2.3
-      - uses: pre-commit/action@v3.0.1
+      - name: Set up mise
+        uses: jdx/mise-action@v5
+        with:
+          cache: true
+      - name: Set up pre-commit cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/pre-commit
+          key: ${{ runner.os }}-pre-commit-${{ hashFiles('.pre-commit-config.yaml') }}
+          restore-keys: |
+            ${{ runner.os }}-pre-commit-
+      - name: Run pre-commit
+        run: mise run pre-commit
   build:
     strategy:
       fail-fast: false
