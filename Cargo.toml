@@ -16,7 +16,7 @@ include = [
     "/oneDNN/third_party",
     "/oneDNN/CMakeLists.txt",
     "/oneDNN/LICENSE",
-    "/oneDNN/README.binary.in",
+    "/oneDNN/README*.in",
     "/oneDNN/THIRD-PARTY-PROGRAMS",
 ]
 keywords = ["deep-neural-networks", "deep-learning", "oneapi", "onednn"]
