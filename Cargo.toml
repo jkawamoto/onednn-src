@@ -1,6 +1,6 @@
 [package]
 name = "onednn-src"
-version = "0.1.25"
+version = "0.1.26"
 authors = ["Junpei Kawamoto <kawamoto.junpei@gmail.com>"]
 categories = ["science"]
 edition = "2024"
@@ -16,7 +16,7 @@ include = [
     "/oneDNN/third_party",
     "/oneDNN/CMakeLists.txt",
     "/oneDNN/LICENSE",
-    "/oneDNN/README.binary.in",
+    "/oneDNN/README*.in",
     "/oneDNN/THIRD-PARTY-PROGRAMS",
 ]
 keywords = ["deep-neural-networks", "deep-learning", "oneapi", "onednn"]
